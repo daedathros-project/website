@@ -12,7 +12,7 @@ logbuch.html         Fortschritt & Meilensteine (Vorlage für neue Einträge im 
 team.html            Teammitglieder & Kontakt
 assets/css/style.css Farben, Layout, Komponenten
 assets/js/main.js    Mobile Navigation
-assets/img/          Logo, Bilder
+assets/img/          Logo (logo.svg mit, logo-mark.svg ohne Hintergrund, logo-original.png)
 ```
 
 ## Lokal ansehen
@@ -23,6 +23,6 @@ assets/img/          Logo, Bilder
 python3 -m http.server 8000
 ```
 
-Gestrichelte Kästen mit „TODO“ (`<div class="placeholder">`) markieren Stellen, die noch befüllt werden müssen.
+Leere Abschnitte sind mit „Noch kein Inhalt.“ markiert.
 
 Hosting z.B. über GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).

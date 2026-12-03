@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daedathros – Robotik-Projekt</title>
-  <meta name="description" content="Daedathros: ein gemeinsamer Roboterarm, drei Wege zum besseren Gelenk. Projektdokumentation und Präsentation.">
+  <title>Daedathros</title>
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt=""> Daedathros</a>
+      <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt=""> Daedathros</a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menü</button>
       <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
         <ul>
@@ -27,107 +26,14 @@
   </header>
 
   <main>
-    <!-- Hero ------------------------------------------------------------ -->
-    <section class="hero">
-      <div class="container">
-        <div>
-          <span class="eyebrow">ETH Student Project House · Robotik</span>
-          <h1>Ein gemeinsamer Arm.<br>Drei Wege zum besseren Gelenk.</h1>
-          <p class="lead">Kurzbeschreibung des Projekts in ein bis zwei Sätzen – was baut ihr, und warum?</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="dokumentation.html">Zur Dokumentation</a>
-            <a class="btn btn-ghost" href="logbuch.html">Fortschritt ansehen</a>
-          </div>
-        </div>
-
-        <!-- Platzhalter-Illustration: stilisierter Arm im Blueprint-Look -->
-        <svg class="hero-art" viewBox="0 0 400 320" fill="none" aria-hidden="true">
-          <g stroke="rgba(255,255,255,.25)" stroke-dasharray="4 6">
-            <circle cx="120" cy="230" r="70"/>
-            <circle cx="240" cy="120" r="48"/>
-          </g>
-          <rect x="60" y="270" width="140" height="16" rx="4" fill="#1b3550" stroke="#19a9b8" stroke-width="2"/>
-          <path d="M120 270 L120 230 L240 120 L330 150" stroke="#e4ecf3" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="120" cy="230" r="18" fill="#12263c" stroke="#19a9b8" stroke-width="4"/>
-          <circle cx="240" cy="120" r="15" fill="#12263c" stroke="#19a9b8" stroke-width="4"/>
-          <circle cx="330" cy="150" r="10" fill="#12263c" stroke="#19a9b8" stroke-width="3"/>
-          <path d="M338 142 l22 -12 M338 158 l22 12" stroke="#e4ecf3" stroke-width="6" stroke-linecap="round"/>
-          <text x="146" y="236" fill="#19a9b8" font-family="monospace" font-size="12">J1</text>
-          <text x="262" y="112" fill="#19a9b8" font-family="monospace" font-size="12">J2</text>
-          <text x="20" y="40" fill="rgba(255,255,255,.4)" font-family="monospace" font-size="11">φ = −360° · f · T</text>
-        </svg>
-      </div>
-    </section>
-
-    <!-- Überblick -------------------------------------------------------- -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">01 / Projekt</span>
-          <h2>Worum es geht</h2>
-          <p>Eine gemeinsame, messbare Armplattform mit einem austauschbaren Versuchsgelenk. Drei Teams untersuchen je eine Frage an genau diesem Arm.</p>
-        </div>
-
-        <div class="grid grid-3">
-          <article class="card card-accent">
-            <span class="card-tag">A</span>
-            <h3>Timing</h3>
-            <p class="muted">Wann wird ein Befehl tatsächlich wirksam?</p>
-            <a href="dokumentation.html#timing">Mehr erfahren →</a>
-          </article>
-          <article class="card card-accent">
-            <span class="card-tag">B</span>
-            <h3>Dämpfung / ML</h3>
-            <p class="muted">Warum schwingt das Gelenk oder bewegt sich ruckartig?</p>
-            <a href="dokumentation.html#daempfung">Mehr erfahren →</a>
-          </article>
-          <article class="card card-accent">
-            <span class="card-tag">C</span>
-            <h3>Getriebe</h3>
-            <p class="muted">Welcher Antrieb passt in den Bauraum und verliert wenig Energie?</p>
-            <a href="dokumentation.html#getriebe">Mehr erfahren →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Kennzahlen ------------------------------------------------------- -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">02 / Stand</span>
-          <h2>Auf einen Blick</h2>
-        </div>
-        <div class="stats">
-          <div class="stat"><div class="stat-value">6</div><div class="stat-label">Teammitglieder</div></div>
-          <div class="stat"><div class="stat-value">3</div><div class="stat-label">Teilprojekte</div></div>
-          <div class="stat"><div class="stat-value">–</div><div class="stat-label">Aktive Achsen</div></div>
-          <div class="stat"><div class="stat-value">P0</div><div class="stat-label">Aktueller Meilenstein</div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Galerie / Medien -------------------------------------------------- -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">03 / Medien</span>
-          <h2>Bilder &amp; Videos</h2>
-        </div>
-        <div class="grid grid-3">
-          <div class="placeholder">Foto vom Aufbau / CAD-Rendering</div>
-          <div class="placeholder">Video vom ersten Bewegungstest</div>
-          <div class="placeholder">Plot: Soll- vs. Istwinkel</div>
-        </div>
-      </div>
+    <section class="intro">
+      <img src="assets/img/logo-mark.svg" alt="Daedathros Logo">
+      <h1>Daedathros</h1>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <span>© <span id="year">2026</span> Team Daedathros · ETH Student Project House</span>
-      <span><a href="team.html">Kontakt</a></span>
-    </div>
+    <div class="container">© <span id="year">2026</span> Daedathros</div>
   </footer>
 
 </body>
