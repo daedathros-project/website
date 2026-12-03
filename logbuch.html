@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logbuch – Daedathros</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt=""> Daedathros</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menü</button>
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="dokumentation.html">Dokumentation</a></li>
+          <li><a href="logbuch.html" aria-current="page">Logbuch</a></li>
+          <li><a href="team.html">Team</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <div>
+          <span class="eyebrow">Logbuch</span>
+          <h1>Fortschritt &amp; Meilensteine</h1>
+          <p class="lead">Neueste Einträge oben.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <ol class="timeline">
+          <!-- Vorlage für neue Einträge:
+          <li>
+            <time datetime="JJJJ-MM-TT">TT.MM.JJJJ</time> <span class="badge">A · Timing</span>
+            <h3>Titel</h3>
+            <p>Was wurde gemacht, was kam heraus?</p>
+          </li>
+          -->
+          <li>
+            <time datetime="2026-12-03">03.12.2026</time> <span class="badge">Allgemein</span>
+            <h3>Website aufgesetzt</h3>
+            <p class="muted">Grundstruktur für Dokumentation und Präsentation erstellt.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-26">26.11.2026</time> <span class="badge">Allgemein</span>
+            <h3>Projektstart</h3>
+            <p class="muted">Lern- und Experimentierguide erstellt.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year">2026</span> Team Daedathros · ETH Student Project House</span>
+      <span><a href="team.html">Kontakt</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
