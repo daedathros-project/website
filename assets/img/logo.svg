@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1932 1932">
+  <rect width="1932" height="1932" fill="#000"/>
+  <g fill="#fff" fill-rule="evenodd">
+    <g id="wing">
+      <path d="M332 312 L392 270 L762 446 L888 690 L886 716 L786 838 L724 840 L719 764 L428 676 L405 585 L350 388 Z
+               M397 335 L471 634 L760 734 L762 797 L842 700 L736 491 Z"/>
+    </g>
+    <use href="#wing" transform="translate(1933 0) scale(-1 1)"/>
+  </g>
+  <circle cx="966" cy="889" r="70" fill="none" stroke="#fff" stroke-width="46"/>
+  <g fill="#fff" fill-rule="evenodd">
+    <path d="M860 1037 L1075 1037 L1185 1255 L997 1662 L938 1662 L749 1255 Z
+             M880 1081 L802 1253 L966 1606 L1131 1253 L1053 1081 Z"/>
+  </g>
+</svg>
